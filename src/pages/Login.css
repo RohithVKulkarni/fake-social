@@ -1,0 +1,151 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+    background: #fcf8f4;
+  }
+  
+  .login-box {
+    background: white;
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .login-title {
+    text-align: center;
+    color: #3b6dc2;
+    margin-bottom: 20px;
+  }
+  
+  .login-input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1rem;
+  }
+  
+  .password-wrapper {
+    position: relative;
+  }
+  
+  .toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 12px;
+    background: none;
+    border: none;
+    color: #3b6dc2;
+    cursor: pointer;
+  }
+  
+  .login-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    font-size: 0.9rem;
+  }
+  
+  .forgot-password {
+    text-decoration: none;
+    color: #3b6dc2;
+  }
+  
+  .login-button {
+    width: 100%;
+    padding: 12px;
+    background-color: #3b6dc2;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  .login-button:hover {
+    background-color: #2858a7;
+  }
+  
+  .login-error {
+    background: #ffd2d2;
+    color: #a33;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+  }
+  .divider {
+    text-align: center;
+    margin: 20px 0 10px;
+    color: #888;
+    font-size: 0.9rem;
+    position: relative;
+  }
+  
+  .divider::before,
+  .divider::after {
+    content: '';
+    height: 1px;
+    background: #ccc;
+    position: absolute;
+    top: 50%;
+    width: 40%;
+  }
+  
+  .divider::before {
+    left: 0;
+  }
+  
+  .divider::after {
+    right: 0;
+  }
+  
+  .social-buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+  }
+  
+  .social-btn {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    font-weight: bold;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    border: none;
+    font-size: 0.95rem;
+  }
+  
+  .social-btn i {
+    margin-right: 8px;
+    font-size: 1.2rem;
+  }
+  
+  .google {
+    background-color: #db4437;
+  }
+  
+  .google:hover {
+    background-color: #c23321;
+  }
+  
+  .github {
+    background-color: #333;
+  }
+  
+  .github:hover {
+    background-color: #222;
+  }
+  

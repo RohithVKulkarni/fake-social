@@ -1,0 +1,224 @@
+/* About Page Styling */
+.about-page {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+    color: #333333; /* Changed from #e0e0e0 to darker for better readability */
+  }
+  
+  .about-hero {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  
+  .about-hero h1 {
+    font-size: 3rem;
+    color: #2e4a84; /* Changed from white to deep blue for contrast */
+    margin-bottom: 10px;
+  }
+  
+  .about-tagline {
+    font-size: 1.2rem;
+    color: #4b6cb7;
+    font-style: italic;
+  }
+  
+  .about-section {
+    margin-bottom: 50px;
+  }
+  
+  .about-section h2 {
+    font-size: 1.8rem;
+    color: #4b6cb7;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+  }
+  
+  .about-section p {
+    line-height: 1.7;
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+    color: #444444; /* Darker for better readability */
+  }
+  
+  /* Process Steps */
+  .process-steps {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 40px 0;
+  }
+  
+  .step {
+    display: flex;
+    width: 30%;
+    min-width: 250px;
+    margin: 15px 0;
+    background-color: #f1f1f1;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+  }
+  
+  .step-number {
+    width: 40px;
+    height: 40px;
+    background-color: #4b6cb7;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-right: 15px;
+  }
+  
+  .step-content h3 {
+    color: #4b6cb7;
+    margin-bottom: 8px;
+  }
+  
+  .step-content p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #333;
+  }
+  
+  /* Tech Stack */
+  .tech-stack {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 30px 0;
+  }
+  
+  .tech-item {
+    text-align: center;
+    margin: 15px;
+  }
+  
+  .tech-icon {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+  
+  /* Info Cards */
+  .info-cards {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .info-card {
+    flex: 1;
+    min-width: 250px;
+    background-color: #f7f7f7;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.05);
+    color: #333;
+  }
+  
+  .info-card h3 {
+    color: #4b6cb7;
+    margin-bottom: 15px;
+  }
+  
+  .info-card p {
+    margin: 0;
+  }
+  
+  /* Resources */
+  .resources {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .resource-link {
+    display: block;
+    color: #4b6cb7;
+    text-decoration: none;
+    padding: 12px 20px;
+    background-color: #f1f1f1;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+  
+  .resource-link:hover {
+    background-color: #e0e0e0;
+    transform: translateX(5px);
+  }
+  
+  /* Social Links */
+  .social-links {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .social-link {
+    display: inline-block;
+    color: #333;
+    text-decoration: none;
+    padding: 10px 20px;
+    background-color: #f1f1f1;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+  
+  .social-link:hover {
+    background-color: #e0e0e0;
+    color: #4b6cb7;
+  }
+  
+  /* CTA Section */
+  .about-cta {
+    text-align: center;
+    background-color: #f1f1f1;
+    border-radius: 16px;
+    padding: 40px;
+    margin-top: 60px;
+  }
+  
+  .about-cta h2 {
+    color: #4b6cb7;
+    margin-bottom: 15px;
+  }
+  
+  .cta-button {
+    display: inline-block;
+    background-color: #4b6cb7;
+    color: white;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+  }
+  
+  .cta-button:hover {
+    background-color: #5d7ec9;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .process-steps {
+      flex-direction: column;
+    }
+  
+    .step {
+      width: 100%;
+      margin: 10px 0;
+    }
+  
+    .info-cards {
+      flex-direction: column;
+    }
+  }
+  

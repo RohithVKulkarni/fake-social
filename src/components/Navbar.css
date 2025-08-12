@@ -1,0 +1,44 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 40px;
+    background: linear-gradient(to right, #fefcf9, #f7f1ea); /* Matches App Background */
+    color: #333;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.04); /* Subtle shadow */
+    border-bottom: none; /* Removed middle line */
+    border-radius: 0 0 18px 18px; /* Rounded bottom for soft look */
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+  
+  .navbar h2 {
+    font-size: 1.8rem;
+    color: #4b6cb7;
+    font-weight: 700;
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .navbar div {
+    display: flex;
+    gap: 18px;
+  }
+  
+  .navbar a {
+    color: #4b6cb7;
+    font-weight: 600;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+    padding: 8px 14px;
+    border-radius: 8px;
+  }
+  
+  .navbar a:hover {
+    color: #3a539b;
+    background-color: rgba(75, 108, 183, 0.08);
+    transform: translateY(-1px);
+  }
+  
